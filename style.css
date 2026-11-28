@@ -1,0 +1,82 @@
+:root{--wine:#6e1230;--gold:#b8893b;--rose:#c98a8f;--ivory:#fff6ec;--peach:#f8c8b6;--blush:#fbdcd0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:#4a2a2f;line-height:1.7;min-height:100vh;
+background:linear-gradient(180deg,#fde6da,#f8cdbd 55%,#fbdccf);overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;width:min(42vw,300px);height:min(42vw,300px);pointer-events:none;z-index:0;
+background:radial-gradient(circle at 30% 30%,#a8204a 0 7%,transparent 8%),radial-gradient(circle at 55% 18%,#c2335f 0 6%,transparent 7%),radial-gradient(circle at 15% 60%,#8e1740 0 8%,transparent 9%),radial-gradient(circle at 48% 45%,#d4577c 0 6%,transparent 7%),radial-gradient(circle at 70% 35%,#a8204a 0 5%,transparent 6%),radial-gradient(circle at 30% 85%,#c2335f 0 5%,transparent 6%);opacity:.8}
+body::before{top:0;left:0;-webkit-mask:radial-gradient(circle at 0 0,#000 30%,transparent 70%);mask:radial-gradient(circle at 0 0,#000 30%,transparent 70%)}
+body::after{top:0;right:0;transform:scaleX(-1);-webkit-mask:radial-gradient(circle at 0 0,#000 30%,transparent 70%);mask:radial-gradient(circle at 0 0,#000 30%,transparent 70%)}
+main,nav,footer{position:relative;z-index:1}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.3rem 1.6rem;padding:1rem;background:rgba(255,246,236,.85);backdrop-filter:blur(6px);border-bottom:1px solid var(--gold);position:sticky;top:0;z-index:5}
+nav a{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--wine);text-decoration:none;padding:.2rem .1rem;border-bottom:2px solid transparent;transition:.3s}
+nav a:hover,nav a.on{border-color:var(--gold);color:var(--gold)}
+section{max-width:1000px;margin:0 auto;padding:3rem 1.2rem;text-align:center}
+.script{font-family:'Great Vibes',cursive;color:var(--wine);font-weight:400}
+h1.script{font-size:clamp(3.6rem,13vw,7rem);line-height:1}
+h2{font-family:'Cormorant Garamond',serif;color:var(--wine);font-size:clamp(1.9rem,5vw,2.8rem);font-weight:600}
+.sub{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;margin:.4rem 0 1.5rem}
+.sep{color:var(--gold);letter-spacing:.6rem;margin:1rem 0}
+.weds{font-family:'Great Vibes',cursive;font-size:2.4rem;color:var(--gold)}
+.date{font-family:'Cormorant Garamond',serif;font-size:1.8rem;letter-spacing:.3rem;color:var(--wine);font-weight:600}
+.btn{display:inline-block;background:var(--wine);color:#fff;border:1px solid var(--gold);border-radius:40px;padding:.8rem 2rem;font:inherit;font-size:1.05rem;cursor:pointer;text-decoration:none;transition:.3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(110,18,48,.3)}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(184,137,59,.6)}50%{box-shadow:0 0 0 14px rgba(184,137,59,0)}}
+.arch{border:3px double var(--gold);border-radius:220px 220px 24px 24px;background:var(--ivory);padding:3rem 1.2rem 2.5rem;box-shadow:0 20px 50px rgba(110,18,48,.2);position:relative;overflow:hidden}
+.arch::before{content:"";position:absolute;inset:0;background:url(img/palace.jpg) center top/cover;opacity:.22}
+.arch>*{position:relative}
+.bells{font-size:1.6rem;letter-spacing:1.5rem}
+.cd{display:flex;justify-content:center;gap:.8rem;margin:1.5rem 0}
+.cd div{min-width:68px;padding:.6rem;border:1px solid var(--gold);border-radius:40px 40px 10px 10px;background:rgba(255,246,236,.9)}
+.cd b{display:block;font:600 1.8rem 'Cormorant Garamond',serif;color:var(--wine)}
+.cd span{font-size:.75rem}
+.frame{border:3px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:14px 90px 14px 90px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(110,18,48,.2)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.frame:hover img{transform:scale(1.06)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin:2rem 0}
+.gal .tall{aspect-ratio:3/4}.gal .wide{aspect-ratio:4/3}
+.gal figure{display:flex;flex-direction:column;gap:.8rem}
+figcaption{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;color:var(--wine)}
+.quote{font:italic 1.8rem 'Cormorant Garamond',serif;color:var(--wine);padding:2rem 1rem}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:2.2rem 1.5rem}
+.card{background:var(--ivory);border:2px solid var(--gold);border-radius:130px 130px 24px 24px;padding:2.2rem 1.4rem 1.8rem;box-shadow:0 14px 30px rgba(110,18,48,.15);transition:.4s}
+.card:hover{transform:translateY(-6px)}
+.card.main{background:linear-gradient(#fff6ec,#f9d9c8);border-width:4px;grid-column:1/-1;max-width:520px;margin:0 auto}
+.ill{width:84px;height:84px;margin:0 auto .6rem;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-size:2.4rem;background:radial-gradient(#fff,var(--blush))}
+.card small{color:var(--gold);font-weight:700;letter-spacing:.15rem}
+.card h3{font:600 1.7rem 'Cormorant Garamond',serif;color:var(--wine);line-height:1.2;margin:.2rem 0}
+.sw{display:flex;justify-content:center;gap:.6rem;margin-top:1rem}
+.sw i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+.venue{display:grid;gap:1.5rem}
+form{max-width:560px;margin:0 auto;display:grid;gap:1rem;background:var(--ivory);border:2px solid var(--gold);border-radius:24px;padding:1.5rem}
+input,textarea{font:inherit;padding:.8rem 1rem;border:1px solid var(--rose);border-radius:12px;background:#fff9f3;width:100%}
+.wishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:2rem;text-align:left}
+.wish{background:var(--ivory);border:1px solid var(--gold);border-radius:60px 60px 16px 16px;padding:1.6rem 1.2rem 1rem;box-shadow:0 8px 20px rgba(110,18,48,.12)}
+.wish b{font-family:'Great Vibes',cursive;font-size:1.7rem;color:var(--wine);font-weight:400}
+.note{font-size:.9rem;background:#fff3d6;border:1px dashed var(--gold);border-radius:10px;padding:.6rem 1rem;margin:1rem auto;max-width:560px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.8rem;margin-top:1.5rem}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid var(--gold);border-radius:12px}
+footer{text-align:center;padding:2.5rem 1rem;background:var(--wine);color:#f6e2c0;border-top:4px double var(--gold)}
+footer p:first-child{font:2rem 'Great Vibes',cursive}
+.rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.pg{scroll-margin-top:60px}
+/* ===== Jodhpur royal palace theme ===== */
+:root{--sand:#e8c9a0;--blue:#2f6a93}
+body{background:
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 0L44 22L22 44L0 22Z M22 9L35 22L22 35L9 22Z' fill='none' stroke='%23b8893b' stroke-opacity='.22' stroke-width='.8'/%3E%3C/svg%3E"),
+linear-gradient(180deg,#fde6da,#f6cdb4 45%,#f2c4a6 75%,#fbdccf)}
+nav{background:linear-gradient(rgba(255,246,236,.94),rgba(232,201,160,.9));border-bottom:3px solid var(--blue);box-shadow:0 2px 0 var(--gold)}
+nav a.on,nav a:hover{border-color:var(--blue);color:var(--blue)}
+.toran{height:34px;margin:-3rem -1.2rem 1.2rem;background:radial-gradient(circle at 50% 0,var(--wine) 0 11px,var(--gold) 12px 14px,transparent 15px) 0 0/44px 34px repeat-x,linear-gradient(var(--blue),var(--blue)) 0 0/100% 5px no-repeat}
+.arch{border:4px double var(--gold);box-shadow:0 0 0 8px var(--sand),0 0 0 10px var(--gold),0 24px 60px rgba(110,18,48,.3);background:linear-gradient(#fff6ec,#f3d9bc)}
+.arch::before{background:linear-gradient(rgba(255,246,236,.94) 30%,rgba(255,246,236,.1) 85%),url(img/palace.jpg) center bottom/cover;opacity:1}
+.arch::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--wine) 0 16px,var(--gold) 16px 32px)}
+.card{background:linear-gradient(#fff6ec,#f3dcc0);border-radius:130px 130px 6px 6px;box-shadow:0 0 0 5px var(--sand),0 0 0 6px var(--gold),0 14px 30px rgba(110,18,48,.2)}
+.card::before{content:"";display:block;width:60px;height:6px;margin:-1rem auto .8rem;border-radius:6px;background:var(--blue)}
+.frame{border-radius:120px 120px 10px 10px;border-color:var(--gold);outline-color:var(--blue)}
+.gal .wide{border-radius:14px 14px 90px 90px}
+h2,.date{text-shadow:0 1px 0 rgba(255,255,255,.6)}
+section>h2::after{content:"";display:block;width:140px;height:10px;margin:.6rem auto 0;background:radial-gradient(circle,var(--blue) 0 3px,transparent 4px) 0 0/20px 10px repeat-x}
+footer{background:linear-gradient(var(--wine),#4a0b20);border-top:6px solid var(--blue);box-shadow:inset 0 4px 0 var(--gold)}
